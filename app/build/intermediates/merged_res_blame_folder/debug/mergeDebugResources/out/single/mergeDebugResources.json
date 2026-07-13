@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.cockpitpro.app-debug-60:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.cockpitpro.app-main-62:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.cockpitpro.app-debug-60:/xml_gesture_service_config.xml.flat",
+        "source": "com.cockpitpro.app-main-62:/xml/gesture_service_config.xml"
+    },
+    {
+        "merged": "com.cockpitpro.app-debug-60:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.cockpitpro.app-main-62:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.cockpitpro.app-debug-60:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.cockpitpro.app-main-62:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.cockpitpro.app-debug-60:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.cockpitpro.app-main-62:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]
